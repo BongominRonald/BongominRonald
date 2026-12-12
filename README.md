@@ -171,10 +171,10 @@ I am a **Software Engineer** specializing in designing and deploying full-stack 
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=BongominRonald&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f14&title_color=78a22f&icon_color=a3e635&text_color=cbd5e1" alt="Ronald's GitHub Stats" height="175" />
+        <img src="./profile/stats.svg" alt="Ronald's GitHub Stats" height="175" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BongominRonald&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f14&title_color=78a22f&text_color=cbd5e1" alt="Top Languages" height="175" />
+        <img src="./profile/top-langs.svg" alt="Top Languages" height="175" />
       </td>
     </tr>
   </table>
